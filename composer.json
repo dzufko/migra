@@ -1,0 +1,18 @@
+{
+  "name": "dzufko/migra",
+  "description": "Lightweight forward-only SQLite3 migration system",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Domen Raz",
+      "email": "domenraz@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "Dzufko\\Migra\\": "src/"
+    }
+  },
+  "require": {}
+}
